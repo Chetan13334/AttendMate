@@ -1,6 +1,9 @@
 import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/react';
 import ExploreContainer from '../components/ExploreContainer';
+import OnLocation from '../components/OnLocation';
+
 import './Home.css';
+
 
 const Home: React.FC = () => {
   return (
@@ -8,7 +11,10 @@ const Home: React.FC = () => {
       <IonHeader>
         <IonToolbar>
           <IonTitle>AttendMate</IonTitle>
-        </IonToolbar>
+               </IonToolbar>
+
+      
+        
       </IonHeader>
       <IonContent fullscreen>
         <IonHeader collapse="condense">
